@@ -1,0 +1,4 @@
+Manual de Gobernanza de IA y Datos 2026.
+1. Privacidad: Todo documento confidencial debe procesarse con modelos locales sin enviar payloads a APIs publicas externas.
+2. Estandar MLOps: Los modelos productivos requieren versionamiento, monitoreo de data drift mensual y explicabilidad mediante SHAP antes de pasar a produccion.
+3. SLA de Inferencia: Las APIs sincronas deben responder en menos de 300ms (P95).
